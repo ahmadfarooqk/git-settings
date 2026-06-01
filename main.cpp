@@ -2,5 +2,5 @@
 using namespace std;
 int main()
 {
-    cout<<"Version 1";
+    cout<<"Version 2";
 }
